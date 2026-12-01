@@ -2,6 +2,7 @@
 
 Aplicação web front-end em tema escuro para gerenciamento de partidas de futebol, cadastro de atletas, registro de súmulas e acompanhamento de ranking, integrada à **AABEC API**.
 
+🔗 **Acesse o projeto online:** [https://aabec.onrender.com](https://aabec.onrender.com)  
 🔗 **API integrada:** [https://aabec-api.onrender.com](https://aabec-api.onrender.com)
 
 ---
@@ -10,7 +11,7 @@ Aplicação web front-end em tema escuro para gerenciamento de partidas de futeb
 
 * **HTML5:** Estruturação semântica das páginas e navegação.
 * **Tailwind CSS (v4 via CDN):** Estilização responsiva (Mobile-First), paleta de cores em modo escuro e layout com Flexbox.
-* **JavaScript:** Consumo da API REST (`https://aabec-api.onrender.com`) e manipulação dinâmica da interface.
+* **JavaScript:** Consumo da API REST e manipulação dinâmica da interface.
 * **SVG:** Ícones vetoriais personalizados para ações, menus e indicadores.
 
 ---
