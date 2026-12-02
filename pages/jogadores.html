@@ -6,7 +6,129 @@
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <title>Jogadores</title>
 </head>
-<body>
-    <h1>Em construção...</h1>
+<body class="bg-[#0C1322]">
+    <header>
+        <section>
+            <div class="flex items-center pl-4 py-3 pr-28 gap-3">
+                <a href="../index.html" class="bg-[#232A3A] w-10 h-10 rounded-full flex items-center justify-center border border-white/10"><img src="../assets/Icon-voltar.svg" alt="Ícone voltar"></a>
+                <h1 class="text-[#DCE2F7] font-semibold text-lg">Jogadores Cadastrados</h1>
+            </div>
+        </section>
+    </header>
+    <main>
+        <section class="mx-4 mt-4 mb-2">
+            <div>
+                <input type="text" placeholder="Buscar por nome ou apelido..." style="background-image: url(../assets/icone-lupa.svg)" class="bg-[#141B2B] w-full rounded-lg bg-no-repeat text-white placeholder-[#86948A] focus:outline-none font-normal text-sm pl-10 pr-4 py-3 bg-[position:12px_center] bg-[length:20px_20px]">
+            </div>
+        </section>
+        <section class="flex flex-col gap-2 mb-4">
+            <!-- essa div sera dinamica no js, falta criar o modal de editar e deletar-->
+            <div class="bg-[#191F2F] mx-4 p-4 rounded-lg">
+                <div class="flex items-center justify-between mb-2">
+                    <h2 class="font-semibold text-lg text-[#DCE2F7]">Gabriel Holanda</h2>
+                    <div class="flex items-center gap-2">
+                        <button class="flex items-center justify-center h-8 w-8 bg-[#232A3A] rounded-lg cursor-pointer"><img src="../assets/icone-editar.svg" alt="ícone Editar"></button>
+                        <button class="flex items-center justify-center h-8 w-8 bg-[#93000A]/20 rounded-lg cursor-pointer"><img src="../assets/icone-deletar.svg" alt="ícone Deletar"></button>
+                    </div>
+                </div>
+                <div class="bg-[#141B2B] flex items-center gap-2.5 pl-2 py-2 rounded-lg">
+                    <p class="text-[10px] font-bold text-[#BBCABF]">Jogos</p><p class="text-xs font-bold text-[#DCE2F7]">10</p>
+                    <p class="text-[10px] font-bold text-[#94DE2D]/80">VIT</p><p class="text-xs font-bold text-[#94DE2D]">7</p>
+                </div>
+            </div>
+            <div class="bg-[#191F2F] mx-4 p-4 rounded-lg">
+                <div class="flex items-center justify-between mb-2">
+                    <h2 class="font-semibold text-lg text-[#DCE2F7]">Bruno Holanda</h2>
+                    <div class="flex items-center gap-2">
+                        <button class="flex items-center justify-center h-8 w-8 bg-[#232A3A] rounded-lg cursor-pointer"><img src="../assets/icone-editar.svg" alt="ícone Editar"></button>
+                        <button class="flex items-center justify-center h-8 w-8 bg-[#93000A]/20 rounded-lg cursor-pointer"><img src="../assets/icone-deletar.svg" alt="ícone Deletar"></button>
+                    </div>
+                </div>
+                <div class="bg-[#141B2B] flex items-center gap-2.5 pl-2 py-2 rounded-lg">
+                    <p class="text-[10px] font-bold text-[#BBCABF]">Jogos</p><p class="text-xs font-bold text-[#DCE2F7]">10</p>
+                    <p class="text-[10px] font-bold text-[#94DE2D]/80">VIT</p><p class="text-xs font-bold text-[#94DE2D]">7</p>
+                </div>
+            </div>
+            <div class="bg-[#191F2F] mx-4 p-4 rounded-lg">
+                <div class="flex items-center justify-between mb-2">
+                    <h2 class="font-semibold text-lg text-[#DCE2F7]">Sergio Holanda</h2>
+                    <div class="flex items-center gap-2">
+                        <button class="flex items-center justify-center h-8 w-8 bg-[#232A3A] rounded-lg cursor-pointer"><img src="../assets/icone-editar.svg" alt="ícone Editar"></button>
+                        <button class="flex items-center justify-center h-8 w-8 bg-[#93000A]/20 rounded-lg cursor-pointer"><img src="../assets/icone-deletar.svg" alt="ícone Deletar"></button>
+                    </div>
+                </div>
+                <div class="bg-[#141B2B] flex items-center gap-2.5 pl-2 py-2 rounded-lg">
+                    <p class="text-[10px] font-bold text-[#BBCABF]">Jogos</p><p class="text-xs font-bold text-[#DCE2F7]">10</p>
+                    <p class="text-[10px] font-bold text-[#94DE2D]/80">VIT</p><p class="text-xs font-bold text-[#94DE2D]">7</p>
+                </div>
+            </div>
+            <div class="bg-[#191F2F] mx-4 p-4 rounded-lg">
+                <div class="flex items-center justify-between mb-2">
+                    <h2 class="font-semibold text-lg text-[#DCE2F7]">Felipe Holanda</h2>
+                    <div class="flex items-center gap-2">
+                        <button class="flex items-center justify-center h-8 w-8 bg-[#232A3A] rounded-lg cursor-pointer"><img src="../assets/icone-editar.svg" alt="ícone Editar"></button>
+                        <button class="flex items-center justify-center h-8 w-8 bg-[#93000A]/20 rounded-lg cursor-pointer"><img src="../assets/icone-deletar.svg" alt="ícone Deletar"></button>
+                    </div>
+                </div>
+                <div class="bg-[#141B2B] flex items-center gap-2.5 pl-2 py-2 rounded-lg">
+                    <p class="text-[10px] font-bold text-[#BBCABF]">Jogos</p><p class="text-xs font-bold text-[#DCE2F7]">10</p>
+                    <p class="text-[10px] font-bold text-[#94DE2D]/80">VIT</p><p class="text-xs font-bold text-[#94DE2D]">7</p>
+                </div>
+            </div>
+            <div class="bg-[#191F2F] mx-4 p-4 rounded-lg">
+                <div class="flex items-center justify-between mb-2">
+                    <h2 class="font-semibold text-lg text-[#DCE2F7]">Marcelo Holanda</h2>
+                    <div class="flex items-center gap-2">
+                        <button class="flex items-center justify-center h-8 w-8 bg-[#232A3A] rounded-lg cursor-pointer"><img src="../assets/icone-editar.svg" alt="ícone Editar"></button>
+                        <button class="flex items-center justify-center h-8 w-8 bg-[#93000A]/20 rounded-lg cursor-pointer"><img src="../assets/icone-deletar.svg" alt="ícone Deletar"></button>
+                    </div>
+                </div>
+                <div class="bg-[#141B2B] flex items-center gap-2.5 pl-2 py-2 rounded-lg">
+                    <p class="text-[10px] font-bold text-[#BBCABF]">Jogos</p><p class="text-xs font-bold text-[#DCE2F7]">10</p>
+                    <p class="text-[10px] font-bold text-[#94DE2D]/80">VIT</p><p class="text-xs font-bold text-[#94DE2D]">7</p>
+                </div>
+            </div>
+            <div class="bg-[#191F2F] mx-4 p-4 rounded-lg">
+                <div class="flex items-center justify-between mb-2">
+                    <h2 class="font-semibold text-lg text-[#DCE2F7]">Toto Holanda</h2>
+                    <div class="flex items-center gap-2">
+                        <button class="flex items-center justify-center h-8 w-8 bg-[#232A3A] rounded-lg cursor-pointer"><img src="../assets/icone-editar.svg" alt="ícone Editar"></button>
+                        <button class="flex items-center justify-center h-8 w-8 bg-[#93000A]/20 rounded-lg cursor-pointer"><img src="../assets/icone-deletar.svg" alt="ícone Deletar"></button>
+                    </div>
+                </div>
+                <div class="bg-[#141B2B] flex items-center gap-2.5 pl-2 py-2 rounded-lg">
+                    <p class="text-[10px] font-bold text-[#BBCABF]">Jogos</p><p class="text-xs font-bold text-[#DCE2F7]">10</p>
+                    <p class="text-[10px] font-bold text-[#94DE2D]/80">VIT</p><p class="text-xs font-bold text-[#94DE2D]">7</p>
+                </div>
+            </div>
+            <div class="bg-[#191F2F] mx-4 p-4 rounded-lg">
+                <div class="flex items-center justify-between mb-2">
+                    <h2 class="font-semibold text-lg text-[#DCE2F7]">Dunga Holanda</h2>
+                    <div class="flex items-center gap-2">
+                        <button class="flex items-center justify-center h-8 w-8 bg-[#232A3A] rounded-lg cursor-pointer"><img src="../assets/icone-editar.svg" alt="ícone Editar"></button>
+                        <button class="flex items-center justify-center h-8 w-8 bg-[#93000A]/20 rounded-lg cursor-pointer"><img src="../assets/icone-deletar.svg" alt="ícone Deletar"></button>
+                    </div>
+                </div>
+                <div class="bg-[#141B2B] flex items-center gap-2.5 pl-2 py-2 rounded-lg">
+                    <p class="text-[10px] font-bold text-[#BBCABF]">Jogos</p><p class="text-xs font-bold text-[#DCE2F7]">10</p>
+                    <p class="text-[10px] font-bold text-[#94DE2D]/80">VIT</p><p class="text-xs font-bold text-[#94DE2D]">7</p>
+                </div>
+            </div>
+            <div class="bg-[#191F2F] mx-4 p-4 rounded-lg">
+                <div class="flex items-center justify-between mb-2">
+                    <h2 class="font-semibold text-lg text-[#DCE2F7]">Marijeso Holanda</h2>
+                    <div class="flex items-center gap-2">
+                        <button class="flex items-center justify-center h-8 w-8 bg-[#232A3A] rounded-lg cursor-pointer"><img src="../assets/icone-editar.svg" alt="ícone Editar"></button>
+                        <button class="flex items-center justify-center h-8 w-8 bg-[#93000A]/20 rounded-lg cursor-pointer"><img src="../assets/icone-deletar.svg" alt="ícone Deletar"></button>
+                    </div>
+                </div>
+                <div class="bg-[#141B2B] flex items-center gap-2.5 pl-2 py-2 rounded-lg">
+                    <p class="text-[10px] font-bold text-[#BBCABF]">Jogos</p><p class="text-xs font-bold text-[#DCE2F7]">10</p>
+                    <p class="text-[10px] font-bold text-[#94DE2D]/80">VIT</p><p class="text-xs font-bold text-[#94DE2D]">7</p>
+                </div>
+            </div>
+
+        </section>
+    </main>
 </body>
 </html>
