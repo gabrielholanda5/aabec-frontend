@@ -6,7 +6,48 @@
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <title>Súmulas</title>
 </head>
-<body>
-    <h1>Em construção...</h1>
+<body class="bg-[#0C1322]">
+    <header>
+        <section>
+            <div class="flex items-center pl-4 py-3 pr-28 gap-3">
+                <a href="../index.html" class="bg-[#232A3A] w-10 h-10 rounded-full flex items-center justify-center border border-white/10"><img src="../assets/icone-voltar.svg" alt="Ícone voltar"></a>
+                <h1 class="text-[#DCE2F7] font-semibold text-lg">Histórico de Súmulas</h1>
+            </div>
+        </section>
+    </header>
+    <main>
+        <!-- essa div sera dinamica no js e tem que criar o model da sumula completa -->
+        <section class="flex flex-col mx-4 gap-4 mb-4">
+            <div class="bg-[#191F2F] px-4 rounded-lg pt-3.5 pb-3">
+               <div>
+                    <!-- data, hora e partida --> data
+               </div>
+               <div class="flex items-center justify-between">
+                    <div class="flex flex-col items-center justify-center">
+                        <div class="w-10 h-10 bg-[#F59E0B]/20 rounded-full flex items-center justify-center">
+                            <img src="../assets/icone-time-amarelo.svg" alt="Ícone Time Amarelo"> 
+                        </div>
+                        <p class="text-[#DCE2F7] font-semibold text-lg">Amarelo</p>
+                    </div>
+                    <div class=" flex bg-[#070E1D] rounded-lg px-4 py-1.5">
+                        <p class="text-[#4EDEA3] font-bold text-3xl">4</p> <img src="../assets/icone-x.svg" alt="" class="px-2.5"> <p class="text-[#DCE2F7] font-bold text-3xl">2</p>
+                    </div>
+                    <div class="flex flex-col items-center justify-center">
+                        <div class="w-10 h-10 bg-[#EF4444]/20 rounded-full flex items-center justify-center">
+                           <img src="../assets/icone-time-vermelho.svg" alt="Ícone Time Vermelho"> 
+                        </div>
+                        <p class="text-[#DCE2F7] font-semibold text-lg">Vermelho</p>
+                    </div>
+               </div>
+               <div>
+                <!-- gols --> gols
+               </div>
+               <div>
+                    <button class=" flex items-center justify-center gap-1.5 py-2.5 font-semibold text-xs text-[#4EDEA3] bg-[#232A3A] rounded-lg w-full cursor-pointer">VER SÚMULA<img src="../assets/icone-seta-direita.svg" alt="ícone atleta salvo"></button>
+               </div>
+            </div>
+            
+        </section>
+    </main>
 </body>
 </html>
