@@ -6,7 +6,281 @@
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <title>Registrar Partida</title>
 </head>
-<body>
-    <h1>Em construção...</h1>
+<body class="bg-[#0C1322]">
+    <header>
+        <section>
+            <div class="flex items-center pl-4 py-3 pr-28 gap-3">
+                <a href="../index.html" class="bg-[#232A3A] w-10 h-10 rounded-full flex items-center justify-center border border-white/10"><img src="../assets/icone-voltar.svg" alt="Ícone voltar"></a>
+                <h1 class="text-[#DCE2F7] font-semibold text-lg">Registrar Partida</h1>
+            </div>
+        </section>
+    </header>
+    <main class="mx-4 mb-6">
+        <section class="mb-4">
+            <div class="mt-2">
+                <h2 class="font-bold text-[#DCE2F7] text-xl">Registrar Partida</h2>
+                <p class="font-normal text-sm text-[#BBCABF]">Súmula rápida à beira do campo</p>
+            </div>
+        </section>
+        <section class="flex flex-col gap-4 mb-4">
+            <div class="bg-[#191F2F] px-4 rounded-lg pt-3.5 pb-3">
+               <div class="mb-4">
+                    <p class="text-[#BBCABF] text-base font-medium">Partida 1</p>
+               </div>
+               <div class="flex items-center justify-between mb-4">
+                    <div class="flex flex-col items-center justify-center">
+                        <div class="w-10 h-10 bg-[#F59E0B]/20 rounded-full flex items-center justify-center">
+                            <img src="../assets/icone-time-amarelo.svg" alt="Ícone Time Amarelo"> 
+                        </div>
+                        <p class="text-[#DCE2F7] font-semibold text-lg">Amarelo</p>
+                        <div class="flex gap-1.5 mt-1">
+                            <button class="flex items-center justify-center w-8 h-8 bg-[#10B981] rounded-lg"><img src="../assets/icone-mais.svg" alt="Ícone mais"></button>
+                            <button class="flex items-center justify-center w-8 h-8 bg-[#232A3A] rounded-lg"><img src="../assets/icone-menos.svg" alt="Ícone menos"></button>
+                        </div>
+                    </div>
+                    <div class=" flex bg-[#070E1D] rounded-lg px-4 py-1.5">
+                        <p class="text-[#4EDEA3] font-bold text-3xl">0</p> <img src="../assets/icone-x.svg" alt="" class="px-2.5"> <p class="text-[#DCE2F7] font-bold text-3xl">0</p>
+                    </div>
+                    <div class="flex flex-col items-center justify-center">
+                        <div class="w-10 h-10 bg-[#EF4444]/20 rounded-full flex items-center justify-center">
+                           <img src="../assets/icone-time-vermelho.svg" alt="Ícone Time Vermelho"> 
+                        </div>
+                        <p class="text-[#DCE2F7] font-semibold text-lg">Vermelho</p>
+                        <div class="flex gap-1.5 mt-1">
+                            <button class="flex items-center justify-center w-8 h-8 bg-[#10B981] rounded-lg"><img src="../assets/icone-mais.svg" alt="Ícone mais"></button>
+                            <button class="flex items-center justify-center w-8 h-8 bg-[#232A3A] rounded-lg"><img src="../assets/icone-menos.svg" alt="Ícone menos"></button>
+                        </div>
+                    </div>
+               </div>
+            </div>
+        </section>
+        <section>
+            <div class="bg-[#191F2F] rounded-lg p-4">
+                <div class="flex gap-1 mb-2">
+                    <img src="../assets/icone-escalacao-times.svg" alt="ícone Escalação dos Times">
+                    <h3 class="font-medium text-base text-[#DCE2F7]">Escalação dos Times</h3>
+                </div>
+                <div class="flex flex-col gap-2">
+                    <div class="bg-[#232C42] p-2 rounded-lg">
+                        <div class="flex items-center justify-between mb-3">
+                            <div class="flex items-center gap-1.5">
+                                <img src="../assets/icone-circulo-amarelo.svg" alt="Ícone Amarelo">
+                                <h4 class="text-[#4EDEA3] font-bold text-base">Amarelo</h4>  
+                            </div>
+                            <div>
+                                <p class="text-[#BBCABF] font-semibold text-xs">Time 1</p>
+                            </div>
+                        </div>
+                        <div class="w-full">
+                            <label for="" class="text-xs font-medium text-[#BBCABF]">
+                                Atleta Disponível
+                            </label>
+                            <div class="relative mt-1">
+                                <select 
+                                    id="atleta" 
+                                    class="w-full appearance-none rounded-lg bg-[#20273B] border border-[#2E3854] px-4 py-3 pr-10 text-sm text-[#E2E8F0] transition-colors hover:bg-[#262F47] focus:border-[#4A5A85] focus:outline-none"
+                                >
+                                    <option value="" disabled selected class="bg-[#191F2F] text-[#9BA6C1]">
+                                        Selecionar atleta cadastrado...
+                                    </option>
+                                    <option value="1" class="bg-[#191F2F] text-white">Atleta 1</option>
+                                    <option value="2" class="bg-[#191F2F] text-white">Atleta 2</option>
+                                </select>
+                                <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3.5 text-[#7884A3]">
+                                    <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-[#232C42] p-2 rounded-lg">
+                        <div class="flex items-center justify-between mb-3">
+                            <div class="flex items-center gap-1.5">
+                                <img src="../assets/icone-circulo-vermelho.svg" alt="Ícone Vermelho">
+                                <h4 class="text-[#94DE2D] font-bold text-base">Vermelho</h4>  
+                            </div>
+                            <div>
+                                <p class="text-[#BBCABF] font-semibold text-xs">Time 2</p>
+                            </div>
+                        </div>
+                        <div class="w-full">
+                            <label for="" class="text-xs font-medium text-[#BBCABF]">
+                                Atleta Disponível
+                            </label>
+                            <div class="relative mt-1">
+                                <select 
+                                    id="atleta" 
+                                    class="w-full appearance-none rounded-lg bg-[#20273B] border border-[#2E3854] px-4 py-3 pr-10 text-sm text-[#E2E8F0] transition-colors hover:bg-[#262F47] focus:border-[#4A5A85] focus:outline-none"
+                                >
+                                    <option value="" disabled selected class="bg-[#191F2F] text-[#9BA6C1]">
+                                        Selecionar atleta cadastrado...
+                                    </option>
+                                    <option value="1" class="bg-[#191F2F] text-white">Atleta 1</option>
+                                    <option value="2" class="bg-[#191F2F] text-white">Atleta 2</option>
+                                </select>
+                                <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3.5 text-[#7884A3]">
+                                    <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>        
+        </section>
+        <section class="mt-4">
+            <div class="bg-[#191F2F] rounded-lg p-4">
+                <div class="flex gap-1 mb-2">
+                    <img src="../assets/icone-bola2.svg" alt="ícone Bola de Futebol">
+                    <h3 class="font-medium text-base text-[#DCE2F7]">Gols da Partida</h3>
+                </div>
+                <div class="bg-[#232C42] p-2 rounded-lg">
+                    <div class="w-full">
+                        <label for="" class="text-xs font-medium text-[#BBCABF]">
+                            Jogador Autor
+                        </label>
+                        <div class="relative mt-1">
+                            <select 
+                                id="atleta" 
+                                class="w-full appearance-none rounded-lg bg-[#20273B] border border-[#2E3854] px-4 py-3 pr-10 text-sm text-[#E2E8F0] transition-colors hover:bg-[#262F47] focus:border-[#4A5A85] focus:outline-none"
+                            >
+                                <option value="" disabled selected class="bg-[#191F2F] text-[#9BA6C1]">
+                                    Selecionar atleta cadastrado...
+                                </option>
+                                <option value="1" class="bg-[#191F2F] text-white">Atleta 1</option>
+                                <option value="2" class="bg-[#191F2F] text-white">Atleta 2</option>
+                            </select>
+                            <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3.5 text-[#7884A3]">
+                                <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="mt-2">
+                            <button class=" flex items-center justify-center gap-1 py-3.5 font-semibold text-xs text-[#003824] bg-[#4EDEA3] rounded-lg w-full cursor-pointer"><img src="../assets/icone-mais2.svg" alt="ícone atleta salvo">Adicionar Gol</button>
+                        </div>
+                    </div>
+                </div>
+            </div>    
+        </section>
+        <section class="mt-4">
+            <div class="bg-[#191F2F] rounded-lg p-4">
+                <div class="flex gap-1 mb-2">
+                    <img src="../assets/icone-assistencia.svg" alt="ícone Assistencia">
+                    <h3 class="font-medium text-base text-[#DCE2F7]">Assistências</h3>
+                </div>
+                <div class="bg-[#232C42] p-2 rounded-lg">
+                    <div class="w-full">
+                        <label for="" class="text-xs font-medium text-[#BBCABF]">
+                            Jogador Garçom
+                        </label>
+                        <div class="relative mt-1">
+                            <select 
+                                id="atleta" 
+                                class="w-full appearance-none rounded-lg bg-[#20273B] border border-[#2E3854] px-4 py-3 pr-10 text-sm text-[#E2E8F0] transition-colors hover:bg-[#262F47] focus:border-[#4A5A85] focus:outline-none"
+                            >
+                                <option value="" disabled selected class="bg-[#191F2F] text-[#9BA6C1]">
+                                    Selecionar atleta cadastrado...
+                                </option>
+                                <option value="1" class="bg-[#191F2F] text-white">Atleta 1</option>
+                                <option value="2" class="bg-[#191F2F] text-white">Atleta 2</option>
+                            </select>
+                            <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3.5 text-[#7884A3]">
+                                <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="mt-2">
+                            <button class=" flex items-center justify-center gap-1 py-3.5 font-semibold text-xs text-[#1F3700] bg-[#94DE2D] rounded-lg w-full cursor-pointer"><img src="../assets/icone-mais2.svg" alt="Ícone Mais">Adicionar Assistência</button>
+                        </div>
+                    </div>
+                </div>
+            </div>    
+        </section>
+        <section class="mt-4">
+            <div class="bg-[#191F2F] rounded-lg p-4">
+                <div class="flex gap-1 mb-2">
+                    <img src="../assets/icone-cartao.svg" alt="ícone Cartão">
+                    <h3 class="font-medium text-base text-[#DCE2F7]">Cartões</h3>
+                </div>
+                <div class="flex flex-col gap-2">
+                    <div class="bg-[#232C42] p-2 rounded-lg">
+                        <div class="flex items-center justify-between mb-3">
+                            <div class="flex items-center gap-1.5">
+                                <img src="../assets/icone-circulo-amarelo.svg" alt="Ícone Amarelo">
+                                <h4 class="text-[#4EDEA3] font-bold text-base">Amarelo</h4>  
+                            </div>
+                            <div>
+                                <p class="text-[#BBCABF] font-semibold text-xs">Time 1</p>
+                            </div>
+                        </div>
+                        <div class="w-full">
+                            <label for="" class="text-xs font-medium text-[#BBCABF]">
+                                Atleta Disponível
+                            </label>
+                            <div class="relative mt-1">
+                                <select 
+                                    id="atleta" 
+                                    class="w-full appearance-none rounded-lg bg-[#20273B] border border-[#2E3854] px-4 py-3 pr-10 text-sm text-[#E2E8F0] transition-colors hover:bg-[#262F47] focus:border-[#4A5A85] focus:outline-none"
+                                >
+                                    <option value="" disabled selected class="bg-[#191F2F] text-[#9BA6C1]">
+                                        Selecionar atleta cadastrado...
+                                    </option>
+                                    <option value="1" class="bg-[#191F2F] text-white">Atleta 1</option>
+                                    <option value="2" class="bg-[#191F2F] text-white">Atleta 2</option>
+                                </select>
+                                <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3.5 text-[#7884A3]">
+                                    <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-[#232C42] p-2 rounded-lg">
+                        <div class="flex items-center justify-between mb-3">
+                            <div class="flex items-center gap-1.5">
+                                <img src="../assets/icone-circulo-vermelho.svg" alt="Ícone Vermelho">
+                                <h4 class="text-[#94DE2D] font-bold text-base">Vermelho</h4>  
+                            </div>
+                            <div>
+                                <p class="text-[#BBCABF] font-semibold text-xs">Time 2</p>
+                            </div>
+                        </div>
+                        <div class="w-full">
+                            <label for="" class="text-xs font-medium text-[#BBCABF]">
+                                Atleta Disponível
+                            </label>
+                            <div class="relative mt-1">
+                                <select 
+                                    id="atleta" 
+                                    class="w-full appearance-none rounded-lg bg-[#20273B] border border-[#2E3854] px-4 py-3 pr-10 text-sm text-[#E2E8F0] transition-colors hover:bg-[#262F47] focus:border-[#4A5A85] focus:outline-none"
+                                >
+                                    <option value="" disabled selected class="bg-[#191F2F] text-[#9BA6C1]">
+                                        Selecionar atleta cadastrado...
+                                    </option>
+                                    <option value="1" class="bg-[#191F2F] text-white">Atleta 1</option>
+                                    <option value="2" class="bg-[#191F2F] text-white">Atleta 2</option>
+                                </select>
+                                <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3.5 text-[#7884A3]">
+                                    <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>        
+        </section>
+        <section>
+            <div class="mt-4">
+                <button class=" flex items-center justify-center gap-1 py-3.5 font-semibold text-xs text-[#003824] bg-[#4EDEA3] rounded-lg w-full cursor-pointer"><img src="../assets/icone-bandeira.svg" alt="ícone atleta salvo">Salvar Súmula</button>
+            </div>
+        </section>
+    </main>    
 </body>
 </html>
