@@ -152,11 +152,29 @@
             </div>
         </section>
         <section class="my-8">
-            <button class="bg-[#4A1C20] flex justify-center items-center gap-2 w-full py-3.5 rounded-lg cursor-pointer">
+            <button onclick="abrirModalDeletar()" class="bg-[#4A1C20] flex justify-center items-center gap-2 w-full py-3.5 rounded-lg cursor-pointer">
                 <img src="../assets/icone-deletar.svg" alt="Ícone Deletar">
                 <p class="text-[#FFB3AF]">Excluir Registro da Partida</p>
             </button>
         </section>
+
+        <!-- modal deletar -->
+        <section id="modal-deletar" class="hidden fixed inset-0 bg-black/70 backdrop-blur-sm justify-center items-center z-50">
+            <div class="flex flex-col w-full bg-[#191F2F] mx-4 p-4 rounded-lg gap-4">
+                <div class="flex items-center justify-center">
+                    <span class="flex items-center justify-center w-16 h-16 rounded-full bg-[#93000A]/20"><img src="../assets/icone-deletar.svg" alt="Ícone Deletar" class="h-8 w-8"></span>
+                </div>
+                <div class="flex justify-center items-center">
+                    <p class="font-semibold text-lg text-[#DCE2F7]">Confirmar Exclusão?</p>
+                </div>
+                <div class="flex justify-around items-center gap-3">
+                    <button onclick="fecharModalDeletar()" class="w-1/2 rounded-lg p-2 bg-[#232A3A]/60 text-[#DCE2F7] cursor-pointer">Cancelar</button>
+                    <button class="w-1/2 rounded-lg p-2 flex items-center justify-center gap-1 text-[#DCE2F7] bg-red-600 cursor-pointer"><img src="../assets/icone-deletar.svg" alt="Ícone Deletar">Excluir</button>
+                </div>
+            </div>
+        </section>
     </main>
+
+    <script src="../js/modal.js"></script>
 </body>
 </html>
