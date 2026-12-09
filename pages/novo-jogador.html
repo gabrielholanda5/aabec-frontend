@@ -29,14 +29,17 @@
                     <p class="text-[#34D399] text-xs font-medium">*Obrigatório</p>
                 </div>
                 
-                <input type="text" placeholder="Ex: Fulano da Silva" style="background-image: url(../assets/icone-registro.svg)" class="bg-[#141B2B] w-full rounded-lg bg-no-repeat text-white placeholder-[#86948A] border border-white/10 focus:outline-none font-normal text-sm pl-10 pr-4 py-3 bg-[position:12px_center] bg-[length:15px_15px]">
+                <input id="input-nome" type="text" required placeholder="Ex: Fulano da Silva" style="background-image: url(../assets/icone-registro.svg)" class="bg-[#141B2B] w-full rounded-lg bg-no-repeat text-white placeholder-[#86948A] border border-white/10 focus:outline-none font-normal text-sm pl-10 pr-4 py-3 bg-[position:12px_center] bg-[length:15px_15px]">
             </div>
         </section>
         <section>
             <div class="flex flex-col items-center gap-2">
-                <button class=" flex items-center justify-center gap-1 py-3.5 font-semibold text-xs text-[#003824] bg-[#4EDEA3] rounded-lg w-full cursor-pointer"><img src="../assets/icone-atleta-salvo.svg" alt="ícone atleta salvo">Salvar Atleta</button>
+                <button id="btn-salvar" onclick="cadastrarJogador()" type="button" class=" flex items-center justify-center gap-1 py-3.5 font-semibold text-xs text-[#003824] bg-[#4EDEA3] rounded-lg w-full cursor-pointer"><img src="../assets/icone-atleta-salvo.svg" alt="ícone atleta salvo">Salvar Atleta</button>
+                <p id="mensagem-feedback" class="text-xs text-center text-[#DCE2F7]"></p>
             </div>
         </section>
     </main>
+
+    <script src="../js/novo-jogador.js"></script>
 </body>
 </html>

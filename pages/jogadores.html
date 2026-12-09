@@ -21,23 +21,11 @@
                 <input id="input-buscar" type="text" placeholder="Buscar por nome ou apelido..." style="background-image: url(../assets/icone-lupa.svg)" class="bg-[#141B2B] w-full rounded-lg bg-no-repeat text-white placeholder-[#86948A] focus:outline-none font-normal text-sm pl-10 pr-4 py-3 bg-[position:12px_center] bg-[length:20px_20px]">
             </div>
         </section>
+
         <section id="lista-jogadores" class="flex flex-col gap-2 mb-4">
-            <!-- essa div sera dinamica no js, falta criar o modal de editar e deletar-->
-            <div class="bg-[#191F2F] mx-4 p-4 rounded-lg">
-                <div class="flex items-center justify-between mb-2">
-                    <h2 class="font-semibold text-lg text-[#DCE2F7]">Gabriel Holanda</h2>
-                    <div>
-                        <button onclick="abrirModalDeletar()" class="flex items-center justify-center h-8 w-8 bg-[#93000A]/20 rounded-lg cursor-pointer"><img src="../assets/icone-deletar.svg" alt="ícone Deletar"></button>
-                    </div>
-                </div>
-                <div class="bg-[#141B2B] flex items-center gap-2.5 pl-2 py-2 rounded-lg">
-                    <p class="text-[10px] font-bold text-[#BBCABF]">Jogos</p><p class="text-xs font-bold text-[#DCE2F7]">10</p>
-                    <p class="text-[10px] font-bold text-[#94DE2D]/80">VIT</p><p class="text-xs font-bold text-[#94DE2D]">7</p>
-                </div>
-            </div>
+            
         </section>
 
-        <!-- modal deletar -->
         <section id="modal-deletar" class="hidden fixed inset-0 bg-black/70 backdrop-blur-sm justify-center items-center z-50">
             <div class="flex flex-col w-full bg-[#191F2F] mx-4 p-4 rounded-lg gap-4">
                 <div class="flex items-center justify-center">
@@ -47,13 +35,14 @@
                     <p class="font-semibold text-lg text-[#DCE2F7]">Confirmar Exclusão?</p>
                 </div>
                 <div class="flex justify-around items-center gap-3">
-                    <button onclick="fecharModalDeletar()" class="w-1/2 rounded-lg p-2 bg-[#232A3A]/60 text-[#DCE2F7] cursor-pointer">Cancelar</button>
-                    <button class="w-1/2 rounded-lg p-2 flex items-center justify-center gap-1 text-[#DCE2F7] bg-red-600 cursor-pointer"><img src="../assets/icone-deletar.svg" alt="Ícone Deletar">Excluir</button>
+                    <button onclick="fecharModalDeletar()" type="button" class="w-1/2 rounded-lg p-2 bg-[#232A3A]/60 text-[#DCE2F7] cursor-pointer">Cancelar</button>
+                    <button id="btn-confirmar-exclusao" type="button" class="w-1/2 rounded-lg p-2 flex items-center justify-center gap-1 text-[#DCE2F7] bg-red-600 cursor-pointer"><img src="../assets/icone-deletar.svg" alt="Ícone Deletar">Excluir</button>
                 </div>
             </div>
         </section>
     </main>
 
     <script src="../js/modal.js"></script>
+    <script src="../js/jogadores.js"></script>
 </body>
 </html>
