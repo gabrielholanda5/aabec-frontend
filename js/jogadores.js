@@ -4,20 +4,35 @@ listaJogadores.id = "lista-jogadores"
 listaJogadores.className = "flex flex-col gap-2 mb-4"
 main.appendChild(listaJogadores)
 
-
 async function buscarJogadores(){
     try {
-        const response = await fetch("https://aabec-api.onrender.com/player")
-        const jogadores = await response.json()
+        const [resPlayers, resRanking, resStats] = await Promise.all([
+            fetch("https://aabec-api.onrender.com/player"),
+            fetch("https://aabec-api.onrender.com/ranking"),
+            fetch("https://aabec-api.onrender.com/playerStat")
+        ])
+
+        const jogadores = await resPlayers.json()
+        const ranking = await resRanking.json()
+        const stats = await resStats.json()
 
         if(jogadores.length == 0){
             listaJogadores.innerHTML = `
-                    <p class="text-[#DCE2F7] text-xs text-center py-6">Nenhum jogador encontrado.</p>
-                `
+                <p class="text-[#DCE2F7] text-xs text-center py-6">Nenhum jogador encontrado.</p>
+            `
             return
         }
 
-        listaJogadores.innerHTML = jogadores.map(jogador => `
+        listaJogadores.innerHTML = jogadores.map(jogador => {
+
+            const dadosRanking = ranking.find(item => item.playerId === jogador.id || item.id === jogador.id)
+
+            const totalJogos = stats.filter(stat => stat.playerId === jogador.id).length
+
+            const totalVitorias = dadosRanking?.wins ?? 0
+
+
+            return `
                 <div class="bg-[#191F2F] mx-4 p-4 rounded-lg">
                     <div class="flex items-center justify-between mb-2">
                         <h2 class="font-semibold text-lg text-[#DCE2F7]">${jogador.name}</h2>
@@ -26,11 +41,12 @@ async function buscarJogadores(){
                         </div>
                     </div>
                     <div class="bg-[#141B2B] flex items-center gap-2.5 pl-2 py-2 rounded-lg">
-                        <p class="text-[10px] font-bold text-[#BBCABF]">Jogos</p><p class="text-xs font-bold text-[#DCE2F7]">10</p>
-                        <p class="text-[10px] font-bold text-[#94DE2D]/80">VIT</p><p class="text-xs font-bold text-[#94DE2D]">7</p>
+                        <p class="text-[10px] font-bold text-[#BBCABF]">Jogos</p><p class="text-xs font-bold text-[#DCE2F7]">${totalJogos}</p>
+                        <p class="text-[10px] font-bold text-[#94DE2D]/80">VIT</p><p class="text-xs font-bold text-[#94DE2D]">${totalVitorias}</p>
                     </div>
                 </div>
-            `).join("")
+            `
+        }).join("")
 
     } catch {
         listaJogadores.innerHTML = `
