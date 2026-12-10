@@ -8,9 +8,9 @@ function abrirModalDeletar(id){
 
     document.querySelector("body").classList.add("overflow-hidden")
 }
-fecharModalDeletar()
-function {
-    const modalDeletar = document.querySelector("#modal-deletar")
+
+function fecharModalDeletar(){
+    const modalDeletar = document.querySelector("#modal-deletar") 
     modalDeletar.classList.remove("flex")
     modalDeletar.classList.add("hidden")
 
