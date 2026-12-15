@@ -38,18 +38,18 @@
                         </div>
                         <p class="text-[#DCE2F7] font-semibold text-lg">Amarelo</p>
                         <div class="flex gap-1.5 mt-1">
-                            <button
+                            <button type="button"
                                 class="flex items-center justify-center w-8 h-8 bg-[#10B981] rounded-lg cursor-pointer"><img
                                     src="../assets/icone-mais.svg" alt="Ícone mais"></button>
-                            <button
+                            <button type="button"
                                 class="flex items-center justify-center w-8 h-8 bg-[#232A3A] rounded-lg cursor-pointer"><img
                                     src="../assets/icone-menos.svg" alt="Ícone menos"></button>
                         </div>
                     </div>
                     <div class=" flex bg-[#070E1D] rounded-lg px-4 py-1.5">
-                        <p class="text-[#4EDEA3] font-bold text-3xl">0</p> <img src="../assets/icone-x.svg" alt=""
-                            class="px-2.5">
-                        <p class="text-[#DCE2F7] font-bold text-3xl">0</p>
+                        <p id="placar-amarelo" class="text-[#4EDEA3] font-bold text-3xl">0</p>
+                        <img src="../assets/icone-x.svg" alt="" class="px-2.5">
+                        <p id="placar-vermelho" class="text-[#DCE2F7] font-bold text-3xl">0</p>
                     </div>
                     <div class="flex flex-col items-center justify-center">
                         <div class="w-10 h-10 bg-[#EF4444]/20 rounded-full flex items-center justify-center">
@@ -57,10 +57,9 @@
                         </div>
                         <p class="text-[#DCE2F7] font-semibold text-lg">Vermelho</p>
                         <div class="flex gap-1.5 mt-1">
-                            <button
-                                class="flex items-center justify-center w-8 h-8 bg-[#10B981] rounded-lg cursor-pointer"><img
+                            <button type="button" class="flex items-center justify-center w-8 h-8 bg-[#10B981] rounded-lg cursor-pointer"><img
                                     src="../assets/icone-mais.svg" alt="Ícone mais"></button>
-                            <button
+                            <button type="button"
                                 class="flex items-center justify-center w-8 h-8 bg-[#232A3A] rounded-lg cursor-pointer"><img
                                     src="../assets/icone-menos.svg" alt="Ícone menos"></button>
                         </div>
@@ -86,11 +85,11 @@
                             </div>
                         </div>
                         <div class="w-full">
-                            <label for="" class="text-xs font-medium text-[#BBCABF]">
+                            <label for="select-atleta-amarelo" class="text-xs font-medium text-[#BBCABF]">
                                 Atleta Disponível
                             </label>
                             <div class="relative mt-1">
-                                <select id="atleta"
+                                <select id="select-atleta-amarelo"
                                     class="w-full appearance-none rounded-lg bg-[#20273B] border border-[#2E3854] px-4 py-3 pr-10 text-sm text-[#E2E8F0] transition-colors hover:bg-[#262F47] focus:border-[#4A5A85] focus:outline-none">
                                     <option value="" disabled selected class="bg-[#191F2F] text-[#9BA6C1]">
                                         Selecionar atleta cadastrado...
@@ -133,13 +132,13 @@
                                 </div>
                             </div>
                             <div class="mt-2">
-                                <button type="button"
+                                <button type="button" id="btn-escalar-amarelo"
                                     class="flex items-center justify-center gap-1 py-3.5 font-semibold text-xs text-[#003824] bg-[#4EDEA3] rounded-lg w-full cursor-pointer">
                                     Escalar jogador
                                 </button>
                             </div>
 
-                            <div class="flex items-center justify-between mt-3.5 bg-[#20273B] border border-[#2E3854] p-2 rounded-lg">
+                            <div id="lista-escalados-amarelo" class="flex items-center justify-between mt-3.5 bg-[#20273B] border border-[#2E3854] p-2 rounded-lg">
                                 <div class="flex items-center gap-2">
                                     <div class="bg-[#4EDEA3]/20 border border-[#4EDEA3]/30 px-1.5 py-0.5 rounded-md">
                                         <p class="text-[#4EDEA3] font-bold text-[10px]">GOL</p>
@@ -165,11 +164,11 @@
                             </div>
                         </div>
                         <div class="w-full">
-                            <label for="" class="text-xs font-medium text-[#BBCABF]">
+                            <label for="select-atleta-vermelho" class="text-xs font-medium text-[#BBCABF]">
                                 Atleta Disponível
                             </label>
                             <div class="relative mt-1">
-                                <select id="atleta"
+                                <select id="select-atleta-vermelho"
                                     class="w-full appearance-none rounded-lg bg-[#20273B] border border-[#2E3854] px-4 py-3 pr-10 text-sm text-[#E2E8F0] transition-colors hover:bg-[#262F47] focus:border-[#4A5A85] focus:outline-none">
                                     <option value="" disabled selected class="bg-[#191F2F] text-[#9BA6C1]">
                                         Selecionar atleta cadastrado...
@@ -186,11 +185,11 @@
                                 </div>
                             </div>
                             <div class="w-full">
-                                <label for="select-posicao-amarelo" class="text-xs font-medium text-[#BBCABF]">
+                                <label for="select-posicao-vermelho" class="text-xs font-medium text-[#BBCABF]">
                                     Posição
                                 </label>
                                 <div class="relative mt-1">
-                                    <select id="select-posicao-amarelo"
+                                    <select id="select-posicao-vermelho"
                                         class="w-full appearance-none rounded-lg bg-[#20273B] border border-[#2E3854] px-4 py-3 pr-10 text-sm text-[#E2E8F0] transition-colors hover:bg-[#262F47] focus:border-[#4A5A85] focus:outline-none">
                                         <option value="" disabled selected class="bg-[#191F2F] text-[#9BA6C1]">
                                             Selecionar posição...
@@ -212,13 +211,13 @@
                                 </div>
                             </div>
                             <div class="mt-2">
-                                <button type="button"
+                                <button type="button" id="btn-escalar-vermelho"
                                     class="flex items-center justify-center gap-1 py-3.5 font-semibold text-xs text-[#003824] bg-[#4EDEA3] rounded-lg w-full cursor-pointer">
                                     Escalar jogador
                                 </button>
                             </div>
 
-                            <div class="flex items-center justify-between mt-3.5 bg-[#20273B] border border-[#2E3854] p-2 rounded-lg">
+                            <div id="lista-escalados-vermelho" class="flex items-center justify-between mt-3.5 bg-[#20273B] border border-[#2E3854] p-2 rounded-lg">
                                 <div class="flex items-center gap-2">
                                     <div class="bg-[#4EDEA3]/20 border border-[#4EDEA3]/30 px-1.5 py-0.5 rounded-md">
                                         <p class="text-[#4EDEA3] font-bold text-[10px]">GOL</p>
@@ -244,11 +243,11 @@
                 </div>
                 <div class="bg-[#232C42] p-2 rounded-lg">
                     <div class="w-full">
-                        <label for="" class="text-xs font-medium text-[#BBCABF]">
+                        <label for="select-gol" class="text-xs font-medium text-[#BBCABF]">
                             Jogador Autor
                         </label>
                         <div class="relative mt-1">
-                            <select id="atleta"
+                            <select id="select-gol"
                                 class="w-full appearance-none rounded-lg bg-[#20273B] border border-[#2E3854] px-4 py-3 pr-10 text-sm text-[#E2E8F0] transition-colors hover:bg-[#262F47] focus:border-[#4A5A85] focus:outline-none">
                                 <option value="" disabled selected class="bg-[#191F2F] text-[#9BA6C1]">
                                     Selecionar atleta cadastrado...
@@ -265,10 +264,10 @@
                             </div>
                         </div>
                         <div class="mt-2">
-                            <button class=" flex items-center justify-center gap-1 py-3.5 font-semibold text-xs text-[#003824] bg-[#4EDEA3] rounded-lg w-full cursor-pointer"><img
+                            <button id="btn-adicionar-gol" class="flex items-center justify-center gap-1 py-3.5 font-semibold text-xs text-[#003824] bg-[#4EDEA3] rounded-lg w-full cursor-pointer"><img
                                     src="../assets/icone-mais2.svg" alt="ícone atleta salvo">Adicionar Gol</button>
                         </div>
-                        <div class="flex items-center justify-between mt-3.5 bg-[#20273B] border border-[#2E3854] p-2 rounded-lg">
+                        <div id="lista-gol" class="flex items-center justify-between mt-3.5 bg-[#20273B] border border-[#2E3854] p-2 rounded-lg">
                             <div class="flex items-center gap-2">
                                 <div class="bg-[#4EDEA3]/20 h-7 w-7 rounded-full flex items-center justify-center">
                                     <img src="../assets/icone-bola2.svg" alt="Ícone Bola" class="h-4 w-4">
@@ -293,11 +292,11 @@
                 </div>
                 <div class="bg-[#232C42] p-2 rounded-lg">
                     <div class="w-full">
-                        <label for="" class="text-xs font-medium text-[#BBCABF]">
+                        <label for="select-assistencia" class="text-xs font-medium text-[#BBCABF]">
                             Jogador Garçom
                         </label>
                         <div class="relative mt-1">
-                            <select id="atleta"
+                            <select id="select-assistencia"
                                 class="w-full appearance-none rounded-lg bg-[#20273B] border border-[#2E3854] px-4 py-3 pr-10 text-sm text-[#E2E8F0] transition-colors hover:bg-[#262F47] focus:border-[#4A5A85] focus:outline-none">
                                 <option value="" disabled selected class="bg-[#191F2F] text-[#9BA6C1]">
                                     Selecionar atleta cadastrado...
@@ -314,11 +313,11 @@
                             </div>
                         </div>
                         <div class="mt-2">
-                            <button
-                                class=" flex items-center justify-center gap-1 py-3.5 font-semibold text-xs text-[#1F3700] bg-[#94DE2D] rounded-lg w-full cursor-pointer"><img
+                            <button id="btn-adicionar-assistencia"
+                                class="flex items-center justify-center gap-1 py-3.5 font-semibold text-xs text-[#1F3700] bg-[#94DE2D] rounded-lg w-full cursor-pointer"><img
                                     src="../assets/icone-mais2.svg" alt="Ícone Mais">Adicionar Assistência</button>
                         </div>
-                        <div class="flex items-center justify-between mt-3.5 bg-[#20273B] border border-[#2E3854] p-2 rounded-lg">
+                        <div id="lista-assistencia" class="flex items-center justify-between mt-3.5 bg-[#20273B] border border-[#2E3854] p-2 rounded-lg">
                             <div class="flex items-center gap-2">
                                 <div class="bg-[#94DE2D]/20 h-7 w-7 rounded-full flex items-center justify-center">
                                     <img src="../assets/icone-assistencia.svg" alt="Ícone Assistencia" class="h-4 w-4">
@@ -353,11 +352,11 @@
                             </div>
                         </div>
                         <div class="w-full">
-                            <label for="" class="text-xs font-medium text-[#BBCABF]">
+                            <label for="select-cartao-amarelo" class="text-xs font-medium text-[#BBCABF]">
                                 Atleta Disponível
                             </label>
                             <div class="relative mt-1">
-                                <select id="atleta"
+                                <select id="select-cartao-amarelo"
                                     class="w-full appearance-none rounded-lg bg-[#20273B] border border-[#2E3854] px-4 py-3 pr-10 text-sm text-[#E2E8F0] transition-colors hover:bg-[#262F47] focus:border-[#4A5A85] focus:outline-none">
                                     <option value="" disabled selected class="bg-[#191F2F] text-[#9BA6C1]">
                                         Selecionar atleta cadastrado...
@@ -373,7 +372,7 @@
                                     </svg>
                                 </div>
                             </div>
-                            <div class="flex items-center justify-between mt-3.5 bg-[#20273B] border border-[#2E3854] p-2 rounded-lg">
+                            <div id="lista-cartao-amarelo" class="flex items-center justify-between mt-3.5 bg-[#20273B] border border-[#2E3854] p-2 rounded-lg">
                                 <div class="flex items-center gap-2">
                                     <div class="bg-[#4EDEA3]/20 border border-[#4EDEA3]/30 px-1.5 py-0.5 rounded-md">
                                         <p class="text-[#4EDEA3] font-bold text-[10px]">GOL</p>
@@ -399,11 +398,11 @@
                             </div>
                         </div>
                         <div class="w-full">
-                            <label for="" class="text-xs font-medium text-[#BBCABF]">
+                            <label for="select-cartao-vermelho" class="text-xs font-medium text-[#BBCABF]">
                                 Atleta Disponível
                             </label>
                             <div class="relative mt-1">
-                                <select id="atleta"
+                                <select id="select-cartao-vermelho"
                                     class="w-full appearance-none rounded-lg bg-[#20273B] border border-[#2E3854] px-4 py-3 pr-10 text-sm text-[#E2E8F0] transition-colors hover:bg-[#262F47] focus:border-[#4A5A85] focus:outline-none">
                                     <option value="" disabled selected class="bg-[#191F2F] text-[#9BA6C1]">
                                         Selecionar atleta cadastrado...
@@ -419,7 +418,7 @@
                                     </svg>
                                 </div>
                             </div>
-                            <div class="flex items-center justify-between mt-3.5 bg-[#20273B] border border-[#2E3854] p-2 rounded-lg">
+                            <div id="lista-cartao-vermelho" class="flex items-center justify-between mt-3.5 bg-[#20273B] border border-[#2E3854] p-2 rounded-lg">
                                 <div class="flex items-center gap-2">
                                     <div class="bg-[#4EDEA3]/20 border border-[#4EDEA3]/30 px-1.5 py-0.5 rounded-md">
                                         <p class="text-[#4EDEA3] font-bold text-[10px]">GOL</p>
@@ -439,7 +438,7 @@
         </section>
         <section>
             <div class="mt-4">
-                <button
+                <button type="button" id="btn-salvar-sumula"
                     class=" flex items-center justify-center gap-1 py-3.5 font-semibold text-xs text-[#003824] bg-[#4EDEA3] rounded-lg w-full cursor-pointer"><img
                         src="../assets/icone-bandeira.svg" alt="ícone atleta salvo">Salvar Súmula</button>
             </div>
