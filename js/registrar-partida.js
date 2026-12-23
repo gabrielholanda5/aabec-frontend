@@ -11,9 +11,19 @@ const btnEscalarVermelho = document.querySelector("#btn-escalar-vermelho")
 const listaEscaladosVermelho = document.querySelector("#lista-escalados-vermelho")
 
 const selectGol = document.querySelector("#select-gol")
+const btnAdicionarGol = document.querySelector("#btn-adicionar-gol")
+const listaGol = document.querySelector("#lista-gol")
+
 const selectAssistencia = document.querySelector("#select-assistencia")
+const btnAdicionarAssistencia = document.querySelector("#btn-adicionar-assistencia")
+const listaAssistencia = document.querySelector("#lista-assistencia")
+
+// vou ver se consigo add os jogadores sem botao
 const selectCartaoAmarelo = document.querySelector("#select-cartao-amarelo")
+const listaCartaoAmarelo = document.querySelector("#lista-cartao-amarelo")
+
 const selectCartaoVermelho = document.querySelector("#select-cartao-vermelho")
+const listaCartaoVermelho = document.querySelector("#lista-cartao-vermelho")
 
 let atletasCadastrados = []
 
@@ -37,6 +47,7 @@ async function carregarAtletas() {
 
         atletasCadastrados = await response.json()
         preencherSelectTimes(atletasCadastrados)
+        atualizarSelects()
         
     } catch (erro) {
         console.error("Falha ao carregar atletas:", erro)
@@ -78,7 +89,8 @@ function renderizarEscalacoes() {
         .forEach((item) => {
             listaEscaladosVermelho.appendChild(criarCardEscalado(item))
         })
-
+    
+    atualizarSelects()
 }
 
 function removerEscalado(playerId){
@@ -171,6 +183,72 @@ function escalarJogador(teamName) {
     selectPosicao.value = ""
 
     renderizarEscalacoes()
+}
+
+function preencherSelectComEscalados(selectGAC){
+
+    selectGAC.innerHTML = `<option value="" disabled selected class="bg-[#191F2F] text-[#9BA6C1]">
+                                Selecionar atleta cadastrado...
+                            </option>`
+
+    estadoPartida.escalados.forEach((item) => {
+        const option = document.createElement("option")
+        option.value = item.playerId
+        option.textContent = `${item.name} (${item.teamName === "TIME_AMARELO" ? "Amarelo" : "Vermelho"})`
+        option.className = "bg-[#191F2F] text-white"
+        selectGAC.appendChild(option)
+    })
+}
+
+function atualizarSelects() {
+    preencherSelectComEscalados(selectGol)
+    preencherSelectComEscalados(selectAssistencia)
+    preencherSelectComEscalados(selectCartaoAmarelo)
+    preencherSelectComEscalados(selectCartaoVermelho)
+}
+
+function buscarEscalado(playerId) {
+    return estadoPartida.escalados.find((item) => String(item.playerId) === String(playerId))
+}
+
+function adicionarGol() {
+    const atleta = buscarEscalado(selectGol.value)
+    if (!atleta) return alert("Selecione um atleta escalado para o gol.")
+
+    estadoPartida.gols.push({
+        id: crypto.randomUUID(),
+        playerId: atleta.playerId,
+        name: atleta.name,
+        teamName: atleta.teamName
+    })
+
+    selectGol.value = ""
+    renderizarGols()
+}
+
+function renderizarGols() {
+    listaGol.innerHTML = ""
+    estadoPartida.gols.forEach((gol) => {
+        const card = document.createElement("div")
+        card.className = "flex items-center justify-between mt-3.5 bg-[#20273B] border border-[#2E3854] p-2 rounded-lg"
+        card.innerHTML = `
+            <div class="flex items-center gap-2">
+                <div class="bg-[#4EDEA3]/20 h-7 w-7 rounded-full flex items-center justify-center">
+                    <img src="../assets/icone-bola2.svg" alt="Ícone Bola" class="h-4 w-4">
+                </div>
+                <p class="text-[#DCE2F7] font-bold text-base">${gol.name}</p>
+            </div>
+        `
+        const btnRemover = document.createElement("button")
+        btnRemover.type = "button"
+        btnRemover.innerHTML = `<img src="../assets/icone-x.svg" alt="Remover" class="cursor-pointer">`
+        btnRemover.addEventListener("click", () => {
+            estadoPartida.gols = estadoPartida.gols.filter((item) => item.id !== gol.id)
+            renderizarGols()
+        })
+        card.appendChild(btnRemover)
+        listaGol.appendChild(card)
+    })
 }
 
 btnEscalarAmarelo.addEventListener("click", () => escalarJogador("TIME_AMARELO"))
