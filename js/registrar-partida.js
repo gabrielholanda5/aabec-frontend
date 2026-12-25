@@ -358,7 +358,7 @@ function adicionarCartaoVermelho(){
         teamName: atleta.teamName
     })
 
-    selectAtletaVermelho.value = ""
+    selectCartaoVermelho.value = ""
     renderizarCartaoVermelho()
 }
 
