@@ -235,7 +235,7 @@
                             </div>
                         </div>
                         <div class="mt-2">
-                            <button onclick="adicionarGol()" id="btn-adicionar-gol" class="flex items-center justify-center gap-1 py-3.5 font-semibold text-xs text-[#003824] bg-[#4EDEA3] rounded-lg w-full cursor-pointer"><img
+                            <button onclick="adicionarGol()" id="btn-adicionar-gol" class="flex items-center justify-center mb-3.5 gap-1 py-3.5 font-semibold text-xs text-[#003824] bg-[#4EDEA3] rounded-lg w-full cursor-pointer"><img
                                     src="../assets/icone-mais2.svg" alt="ícone atleta salvo">Adicionar Gol</button>
                         </div>
 
@@ -271,7 +271,7 @@
                         </div>
                         <div class="mt-2">
                             <button onclick="adicionarAssistencia()" id="btn-adicionar-assistencia"
-                                class="flex items-center justify-center gap-1 py-3.5 font-semibold text-xs text-[#1F3700] bg-[#94DE2D] rounded-lg w-full cursor-pointer"><img
+                                class="flex items-center justify-center mb-3.5 gap-1 py-3.5 font-semibold text-xs text-[#1F3700] bg-[#94DE2D] rounded-lg w-full cursor-pointer"><img
                                     src="../assets/icone-mais2.svg" alt="Ícone Mais">Adicionar Assistência</button>
                         </div>
 
@@ -303,14 +303,10 @@
                             <label for="select-cartao-amarelo" class="text-xs font-medium text-[#BBCABF]">
                                 Atleta Disponível
                             </label>
-                            <div class="relative mt-1">
-                                <select id="select-cartao-amarelo"
-                                    class="w-full appearance-none rounded-lg bg-[#20273B] border border-[#2E3854] px-4 py-3 pr-10 text-sm text-[#E2E8F0] transition-colors hover:bg-[#262F47] focus:border-[#4A5A85] focus:outline-none">
-                                    <!-- <option value="" disabled selected class="bg-[#191F2F] text-[#9BA6C1]">
-                                        Selecionar atleta cadastrado...
-                                    </option>
-                                    <option value="1" class="bg-[#191F2F] text-white">Atleta 1</option>
-                                    <option value="2" class="bg-[#191F2F] text-white">Atleta 2</option> -->
+                            <div class="relative mt-1 mb-3.5">
+                                <select onchange="adicionarCartaoAmarelo()" id="select-cartao-amarelo"
+                                    class="w-full  appearance-none rounded-lg bg-[#20273B] border border-[#2E3854] px-4 py-3 pr-10 text-sm text-[#E2E8F0] transition-colors hover:bg-[#262F47] focus:border-[#4A5A85] focus:outline-none">
+
                                 </select>
                                 <div
                                     class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3.5 text-[#7884A3]">
@@ -320,19 +316,7 @@
                                     </svg>
                                 </div>
                             </div>
-                            <!-- <div id="lista-cartao-amarelo" class="flex items-center justify-between mt-3.5 bg-[#20273B] border border-[#2E3854] p-2 rounded-lg">
-                                <div class="flex items-center gap-2">
-                                    <div class="bg-[#4EDEA3]/20 border border-[#4EDEA3]/30 px-1.5 py-0.5 rounded-md">
-                                        <p class="text-[#4EDEA3] font-bold text-[10px]">GOL</p>
-                                    </div>
-                                    <div>
-                                        <p class="text-[#DCE2F7] font-bold text-base">Gabriel</p>
-                                    </div>
-                                </div>
-                                <div>
-                                    <button><img src="../assets/icone-x.svg" alt="ícone X" class="cursor-pointer"></button>
-                                </div>
-                            </div> -->
+
                             <div id="lista-cartao-amarelo" class="flex flex-col gap-2">
                                 
                             </div>
@@ -352,14 +336,10 @@
                             <label for="select-cartao-vermelho" class="text-xs font-medium text-[#BBCABF]">
                                 Atleta Disponível
                             </label>
-                            <div class="relative mt-1">
-                                <select id="select-cartao-vermelho"
+                            <div class="relative mt-1 mb-3.5">
+                                <select onchange="adicionarCartaoVermelho()" id="select-cartao-vermelho"
                                     class="w-full appearance-none rounded-lg bg-[#20273B] border border-[#2E3854] px-4 py-3 pr-10 text-sm text-[#E2E8F0] transition-colors hover:bg-[#262F47] focus:border-[#4A5A85] focus:outline-none">
-                                    <!-- <option value="" disabled selected class="bg-[#191F2F] text-[#9BA6C1]">
-                                        Selecionar atleta cadastrado...
-                                    </option>
-                                    <option value="1" class="bg-[#191F2F] text-white">Atleta 1</option>
-                                    <option value="2" class="bg-[#191F2F] text-white">Atleta 2</option> -->
+
                                 </select>
                                 <div
                                     class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3.5 text-[#7884A3]">
@@ -369,19 +349,7 @@
                                     </svg>
                                 </div>
                             </div>
-                            <!-- <div id="lista-cartao-vermelho" class="flex items-center justify-between mt-3.5 bg-[#20273B] border border-[#2E3854] p-2 rounded-lg">
-                                <div class="flex items-center gap-2">
-                                    <div class="bg-[#4EDEA3]/20 border border-[#4EDEA3]/30 px-1.5 py-0.5 rounded-md">
-                                        <p class="text-[#4EDEA3] font-bold text-[10px]">GOL</p>
-                                    </div>
-                                    <div>
-                                        <p class="text-[#DCE2F7] font-bold text-base">Gabriel</p>
-                                    </div>
-                                </div>
-                                <div>
-                                    <button><img src="../assets/icone-x.svg" alt="ícone X" class="cursor-pointer"></button>
-                                </div>
-                            </div> -->
+
                             <div id="lista-cartao-vermelho" class="flex flex-col gap-2">
 
                             </div>

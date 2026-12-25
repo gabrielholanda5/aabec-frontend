@@ -230,7 +230,7 @@ function renderizarGols() {
     listaGol.innerHTML = ""
     estadoPartida.gols.forEach((gol) => {
         const card = document.createElement("div")
-        card.className = "flex items-center justify-between mt-3.5 bg-[#20273B] border border-[#2E3854] p-2 rounded-lg"
+        card.className = "flex items-center justify-between bg-[#20273B] border border-[#2E3854] p-2 rounded-lg"
         card.innerHTML = `
             <div class="flex items-center gap-2">
                 <div class="bg-[#4EDEA3]/20 h-7 w-7 rounded-full flex items-center justify-center">
@@ -274,7 +274,7 @@ function renderizarAssistencia(){
 
     estadoPartida.assistencias.forEach((assistencia) => {
         const card = document.createElement("div")
-        card.className = "flex items-center justify-between mt-3.5 bg-[#20273B] border border-[#2E3854] p-2 rounded-lg"
+        card.className = "flex items-center justify-between bg-[#20273B] border border-[#2E3854] p-2 rounded-lg"
         card.innerHTML = `
                 <div class="flex items-center gap-2">
                     <div class="bg-[#94DE2D]/20 h-7 w-7 rounded-full flex items-center justify-center">
@@ -297,6 +297,101 @@ function renderizarAssistencia(){
         listaAssistencia.appendChild(card)
     })
 }
+
+function adicionarCartaoAmarelo(){
+    const atleta = buscarEscalado(selectCartaoAmarelo.value)
+
+    if(!atleta) return
+
+    estadoPartida.cartoesAmarelos.push({
+        id: crypto.randomUUID(),
+        playerId: atleta.playerId,
+        name: atleta.name,
+        position: atleta.position,
+        teamName: atleta.teamName
+    })
+
+    selectCartaoAmarelo.value = ""
+    renderizarCartaoAmarelo()
+}
+
+function renderizarCartaoAmarelo(){
+    listaCartaoAmarelo.innerHTML = ""
+
+    estadoPartida.cartoesAmarelos.forEach((cartao) => {
+        const card = document.createElement("div")
+        card.className = "flex items-center justify-between bg-[#20273B] border border-[#2E3854] p-2 rounded-lg"
+        card.innerHTML = `
+            <div class="flex items-center gap-2">
+                <div class="bg-[#4EDEA3]/20 border border-[#4EDEA3]/30 px-1.5 py-0.5 rounded-md">
+                    <p class="text-[#4EDEA3] font-bold text-[10px]">${cartao.position}</p>
+                </div>
+                <div>
+                    <p class="text-[#DCE2F7] font-bold text-base">${cartao.name}</p>
+                </div>
+            </div>
+        `
+        const btnRemover = document.createElement("button")
+        btnRemover.type = "button"
+        btnRemover.innerHTML = `<img src="../assets/icone-x.svg" alt="ícone X" class="cursor-pointer">`
+        btnRemover.addEventListener("click", () => {
+            estadoPartida.cartoesAmarelos = estadoPartida.cartoesAmarelos.filter((item) => item.id !== cartao.id)
+            renderizarCartaoAmarelo()
+        })
+        
+        card.appendChild(btnRemover)
+        listaCartaoAmarelo.appendChild(card)
+    })
+    
+}
+
+function adicionarCartaoVermelho(){
+    const atleta = buscarEscalado(selectCartaoVermelho.value)
+    
+    if(!atleta) return
+
+    estadoPartida.cartoesVermelhos.push({
+        id: crypto.randomUUID(),
+        playerId: atleta.playerId,
+        name: atleta.name,
+        position: atleta.position,
+        teamName: atleta.teamName
+    })
+
+    selectAtletaVermelho.value = ""
+    renderizarCartaoVermelho()
+}
+
+function renderizarCartaoVermelho(){
+    listaCartaoVermelho.innerHTML = ""
+
+    estadoPartida.cartoesVermelhos.forEach((cartao) => {
+        const card = document.createElement("div")
+        card.className = "flex items-center justify-between  bg-[#20273B] border border-[#2E3854] p-2 rounded-lg"
+        card.innerHTML = `
+            <div class="flex items-center gap-2">
+                <div class="bg-[#4EDEA3]/20 border border-[#4EDEA3]/30 px-1.5 py-0.5 rounded-md">
+                    <p class="text-[#4EDEA3] font-bold text-[10px]">${cartao.position}</p>
+                </div>
+                <div>
+                    <p class="text-[#DCE2F7] font-bold text-base">${cartao.name}</p>
+                </div>
+            </div>
+        `
+        const btnRemover = document.createElement("button")
+        btnRemover.type = "button"
+        btnRemover.innerHTML = `<img src="../assets/icone-x.svg" alt="ícone X" class="cursor-pointer">`
+        btnRemover.addEventListener("click", () => {
+            estadoPartida.cartoesVermelhos = estadoPartida.cartoesVermelhos.filter((item) => item.id !== cartao.id)
+
+            renderizarCartaoVermelho()
+        })
+        
+        card.appendChild(btnRemover)
+        listaCartaoVermelho.appendChild(card)
+    })
+}
+
 
 btnEscalarAmarelo.addEventListener("click", () => escalarJogador("TIME_AMARELO"))
 btnEscalarVermelho.addEventListener("click", () => escalarJogador("TIME_VERMELHO"))
