@@ -392,8 +392,4 @@ function renderizarCartaoVermelho(){
     })
 }
 
-
-btnEscalarAmarelo.addEventListener("click", () => escalarJogador("TIME_AMARELO"))
-btnEscalarVermelho.addEventListener("click", () => escalarJogador("TIME_VERMELHO"))
-
 carregarAtletas()
