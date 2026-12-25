@@ -213,7 +213,7 @@ function buscarEscalado(playerId) {
 
 function adicionarGol() {
     const atleta = buscarEscalado(selectGol.value)
-    if (!atleta) return alert("Selecione um atleta escalado para o gol.")
+    if (!atleta) return alert("Nenhum jogador selecionado.")
 
     estadoPartida.gols.push({
         id: crypto.randomUUID(),
@@ -248,6 +248,53 @@ function renderizarGols() {
         })
         card.appendChild(btnRemover)
         listaGol.appendChild(card)
+    })
+}
+
+function adicionarAssistencia(){
+    const atleta = buscarEscalado(selectAssistencia.value)
+
+    if(!atleta){
+        return alert ("Nenhum jogador selecionado.")
+    }
+
+    estadoPartida.assistencias.push({
+        id: crypto.randomUUID(),
+        playerId: atleta.playerId,
+        name: atleta.name,
+        teamName: atleta.teamName
+    })
+
+    selectAssistencia.value = ""
+    renderizarAssistencia()
+}
+
+function renderizarAssistencia(){
+    listaAssistencia.innerHTML = ""
+
+    estadoPartida.assistencias.forEach((assistencia) => {
+        const card = document.createElement("div")
+        card.className = "flex items-center justify-between mt-3.5 bg-[#20273B] border border-[#2E3854] p-2 rounded-lg"
+        card.innerHTML = `
+                <div class="flex items-center gap-2">
+                    <div class="bg-[#94DE2D]/20 h-7 w-7 rounded-full flex items-center justify-center">
+                        <img src="../assets/icone-assistencia.svg" alt="Ícone Assistencia" class="h-4 w-4">
+                    </div>
+                    <div>
+                        <p class="text-[#DCE2F7] font-bold text-base">${assistencia.name}</p>
+                    </div>
+                </div>
+            `
+        const btnRemover = document.createElement("button")
+        btnRemover.type = "button"
+        btnRemover.innerHTML = `<img src="../assets/icone-x.svg" alt="Remover" class="cursor-pointer">`
+        btnRemover.addEventListener("click", () => {
+            estadoPartida.assistencias = estadoPartida.assistencias.filter((item) => item.id !== assistencia.id)
+            renderizarAssistencia()
+        })
+
+        card.appendChild(btnRemover)
+        listaAssistencia.appendChild(card)
     })
 }
 
