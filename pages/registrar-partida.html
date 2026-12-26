@@ -38,10 +38,10 @@
                         </div>
                         <p class="text-[#DCE2F7] font-semibold text-lg">Amarelo</p>
                         <div class="flex gap-1.5 mt-1">
-                            <button type="button"
+                            <button onclick="btnMaisAmarelo()" type="button"
                                 class="flex items-center justify-center w-8 h-8 bg-[#10B981] rounded-lg cursor-pointer"><img
                                     src="../assets/icone-mais.svg" alt="Ícone mais"></button>
-                            <button type="button"
+                            <button onclick="btnMenosAmarelo()" type="button"
                                 class="flex items-center justify-center w-8 h-8 bg-[#232A3A] rounded-lg cursor-pointer"><img
                                     src="../assets/icone-menos.svg" alt="Ícone menos"></button>
                         </div>
@@ -57,9 +57,9 @@
                         </div>
                         <p class="text-[#DCE2F7] font-semibold text-lg">Vermelho</p>
                         <div class="flex gap-1.5 mt-1">
-                            <button type="button" class="flex items-center justify-center w-8 h-8 bg-[#10B981] rounded-lg cursor-pointer"><img
+                            <button onclick="btnMaisVermelho()" type="button" class="flex items-center justify-center w-8 h-8 bg-[#10B981] rounded-lg cursor-pointer"><img
                                     src="../assets/icone-mais.svg" alt="Ícone mais"></button>
-                            <button type="button"
+                            <button onclick="btnMenosVermelho()" type="button"
                                 class="flex items-center justify-center w-8 h-8 bg-[#232A3A] rounded-lg cursor-pointer"><img
                                     src="../assets/icone-menos.svg" alt="Ícone menos"></button>
                         </div>
@@ -235,7 +235,7 @@
                             </div>
                         </div>
                         <div class="mt-2">
-                            <button onclick="adicionarGol()" id="btn-adicionar-gol" class="flex items-center justify-center mb-3.5 gap-1 py-3.5 font-semibold text-xs text-[#003824] bg-[#4EDEA3] rounded-lg w-full cursor-pointer"><img
+                            <button onclick="adicionarGol()" type="button" id="btn-adicionar-gol" class="flex items-center justify-center mb-3.5 gap-1 py-3.5 font-semibold text-xs text-[#003824] bg-[#4EDEA3] rounded-lg w-full cursor-pointer"><img
                                     src="../assets/icone-mais2.svg" alt="ícone atleta salvo">Adicionar Gol</button>
                         </div>
 
@@ -270,7 +270,7 @@
                             </div>
                         </div>
                         <div class="mt-2">
-                            <button onclick="adicionarAssistencia()" id="btn-adicionar-assistencia"
+                            <button onclick="adicionarAssistencia()" type="button" id="btn-adicionar-assistencia"
                                 class="flex items-center justify-center mb-3.5 gap-1 py-3.5 font-semibold text-xs text-[#1F3700] bg-[#94DE2D] rounded-lg w-full cursor-pointer"><img
                                     src="../assets/icone-mais2.svg" alt="Ícone Mais">Adicionar Assistência</button>
                         </div>

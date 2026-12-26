@@ -18,12 +18,16 @@ const selectAssistencia = document.querySelector("#select-assistencia")
 const btnAdicionarAssistencia = document.querySelector("#btn-adicionar-assistencia")
 const listaAssistencia = document.querySelector("#lista-assistencia")
 
-// vou ver se consigo add os jogadores sem botao
 const selectCartaoAmarelo = document.querySelector("#select-cartao-amarelo")
 const listaCartaoAmarelo = document.querySelector("#lista-cartao-amarelo")
 
 const selectCartaoVermelho = document.querySelector("#select-cartao-vermelho")
 const listaCartaoVermelho = document.querySelector("#lista-cartao-vermelho")
+
+const placarAmarelo = document.querySelector("#placar-amarelo")
+const placarVermelho = document.querySelector("#placar-vermelho")
+
+const btnSalvarSumula = document.querySelector("#btn-salvar-sumula")
 
 let atletasCadastrados = []
 
@@ -391,5 +395,41 @@ function renderizarCartaoVermelho(){
         listaCartaoVermelho.appendChild(card)
     })
 }
+
+function atualizarPlacarAmarelo(){
+    placarAmarelo.textContent = estadoPartida.golsAmarelo
+}
+
+function btnMaisAmarelo(){
+    estadoPartida.golsAmarelo += 1
+    atualizarPlacarAmarelo()
+}
+
+function btnMenosAmarelo(){
+    if(estadoPartida.golsAmarelo === 0){
+        return
+    }
+
+    estadoPartida.golsAmarelo -= 1
+    atualizarPlacarAmarelo()
+}
+
+function atualizarPlacarVermelho(){
+    placarVermelho.textContent = estadoPartida.golsVermelho
+}
+
+function btnMaisVermelho(){
+    estadoPartida.golsVermelho += 1
+    atualizarPlacarVermelho()
+}
+
+function btnMenosVermelho(){
+    if(estadoPartida.golsVermelho === 0) return
+
+    estadoPartida.golsVermelho -= 1
+    atualizarPlacarVermelho()
+}
+
+
 
 carregarAtletas()
